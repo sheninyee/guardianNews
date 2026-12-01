@@ -25,3 +25,4 @@ Connected through The Guardian Open Platform API for searches, content, tags, an
 # Future Improvements
 + Add profiles to allow saving and commenting on specific news articles
 + Add preference pickers to choose what type of news gets prioritized
++ Include more filtering methods, categorized by retrieval method
