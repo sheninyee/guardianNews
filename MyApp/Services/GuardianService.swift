@@ -9,7 +9,7 @@
 import Foundation
 
 class GuardianService {
-    let apiKey = "02642d29-c613-4ccc-a51a-0c4efb2bba18" // temp
+    let apiKey = "02642d29-c613-4ccc-a51a-0c4efb2bba18" // for submission
 
     private func performRequest<T: Decodable>(url: URL, as type: T.Type) async throws -> T {
         do {
