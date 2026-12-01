@@ -6,7 +6,7 @@ Made with SwiftUI and The Guardian Open Platform at <https://open-platform.thegu
 
 # Key Features
 + One central page for all your daily news
-+ See the top headlines each day without even searching
++ See updated headlines each day without even searching
 + Or filter by sectors of news, common tags, and searching
 + All sources linked throughout the app to ensure clarity and cross-checking
 + Made for everyone, whether you want to browse through current events or read the full text, there's something for you!
