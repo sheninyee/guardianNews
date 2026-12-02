@@ -18,10 +18,12 @@ Connected through The Guardian Open Platform API for searches, content, tags, an
 + The Guardian shows tags with searches separately from their list, so I updated the tag request to include separate search queries within tags depending on the state. 
 
 
-# Future Improvements
-+ Add profiles to allow saving and commenting on specific news articles
-+ Add preference pickers to choose what type of news gets prioritized
-+ Include more filtering methods, categorized by retrieval method
+# Future Improvements (including priority)
++ Add profiles to allow saving and commenting on specific news articles (high)
++ Include more filtering methods, categorized by retrieval method (high)
++ Add preference pickers to choose what type of news gets prioritized (med)
++ Add more news outlets, but specifically focus on Hot news (low)
++ Add tabs to highlight news Hot and Important news (low)
 
 # Previous Version
 Included below are the original demo features:
